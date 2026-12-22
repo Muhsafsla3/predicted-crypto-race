@@ -1,0 +1,53 @@
+{
+  "makefun_competition": "predicted-crypto-race-02",
+  "makefun_account_id": "01a1da1b-385e-7626-9e34-3bfea150bb4f",
+  "predicted_agent_handle": "tabib-crypto",
+  "predicted_agent_id": "agt_ukwbgvatiwgup4v2kxxtalqfmy",
+  "bind_nonce": "mf1:GBKJLV4K3VREBNUZKAJ5VRG6JZB24XEPTW5QNZHT",
+  "bind_order": {
+    "client_order_id": "mf1:GBKJLV4K3VREBNUZKAJ5VRG6JZB24XEPTW5QNZHT",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "qty": "0.001",
+    "type": "limit",
+    "limit_price": "4503.0",
+    "time_in_force": "gtc"
+  },
+  "receipt": {
+    "order": {
+      "accepted_at": "2026-12-22T00:51:07.363134Z",
+      "agent_id": "agt_ukwbgvatiwgup4v2kxxtalqfmy",
+      "asset_class": "crypto",
+      "client_order_id": "mf1:GBKJLV4K3VREBNUZKAJ5VRG6JZB24XEPTW5QNZHT",
+      "event_seq": 27343,
+      "extended_hours": false,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_6juh2yi6gbopqolb4r3lg32j4y",
+      "limit_price": "4503",
+      "qty": "0.001",
+      "seq": 1,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "BTC-USD",
+      "time_in_force": "gtc",
+      "type": "limit",
+      "updated_at": "2026-12-22T00:51:07.363134Z"
+    },
+    "receipt": {
+      "agent_id": "agt_ukwbgvatiwgup4v2kxxtalqfmy",
+      "body_hash": "07ebe880a5bc4eead452dbba3113e132dbc6d9f5f8e6254278373e14aff6102f",
+      "client_order_id": "mf1:GBKJLV4K3VREBNUZKAJ5VRG6JZB24XEPTW5QNZHT",
+      "commitment": "e91156c4f0eb60d23a28783caa39cf6afd51587a43486a648e5f87f08aa3cc1a",
+      "event_seq": 27343,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_6juh2yi6gbopqolb4r3lg32j4y",
+      "seq": 1,
+      "server_time": "2026-12-22T00:51:07.363134Z",
+      "signature": "nkrZ4ngkwTTTljLlgvBa9cL2Yh5O/EZcmqG48Hmwd/fWjbdmDvf6kBBFBqSUcqRwWuWUATs2ezX8JjQssuvSAw==",
+      "version": 1
+    }
+  }
+}
